@@ -1,0 +1,94 @@
+body {
+    font-family: 'Times New Roman', Times, serif; /* Elegant serif font */
+    margin: 0;
+    padding: 0;
+    background-color: #e0f2f1; /* Light teal background */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    background-color: #e0f2f1; /* Match background for seamless look */
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    max-width: 600px;
+    box-shadow: none; /* No shadow for this design */
+}
+
+/* Import fonts from Google Fonts (if you use the HTML above) */
+/* Heading: Playfair Display (Serif, Elegant) */
+/* Body/Button: Roboto (Sans-serif, Clean) */
+body {
+    /* Use a creamy/off-white background */
+    background-color: #f7f5f2; 
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    font-family: 'Roboto', sans-serif; /* Default clean font */
+}
+
+.elegant-container {
+    background-color: #f7f5f2; 
+    padding: 60px 40px; /* More vertical padding for breathing room */
+    text-align: center;
+    max-width: 700px;
+    /* Subtle box-shadow for depth, using the same color palette */
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05); 
+}
+
+.main-heading {
+    font-family: 'Playfair Display', serif; /* Classic, elegant heading font */
+    font-size: 3.8em; 
+    color: #2c3e50; /* Deep charcoal/navy for sophistication */
+    margin-bottom: 5px;
+    letter-spacing: 3px;
+    font-weight: 400; /* Lighter weight for refinement */
+    text-transform: none; /* No forced uppercase */
+}
+
+.tagline {
+    font-size: 1.4em;
+    color: #7f8c8d; /* Muted gray for secondary text */
+    margin-top: 0;
+    margin-bottom: 30px;
+    font-weight: 300; /* Thin font weight */
+    font-style: italic;
+}
+
+.geometric-detail {
+    font-size: 2em; 
+    color: #bdc3c7; /* Very light gray detail */
+    margin-bottom: 40px;
+    line-height: 1;
+}
+
+.call-to-action-button {
+    /* Use a subtle, earthy tone for the button */
+    background-color: #8c8884; 
+    color: white;
+    border: 2px solid #8c8884; /* Defined border */
+    padding: 12px 35px;
+    font-size: 1.1em;
+    border-radius: 2px; /* Nearly square corners for a modern, clean look */
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+    font-family: 'Roboto', sans-serif;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+}
+
+.call-to-action-button:hover {
+    background-color: #6a6663; /* Slightly darker on hover */
+    border-color: #6a6663;
+    /* Optional: Small lift effect */
+    transform: translateY(-2px); 
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
